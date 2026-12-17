@@ -1,0 +1,120 @@
+/* css/styles.css */
+
+/* Slide 26: base and layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.page-shell {
+  width: min(100% - 2rem, 1100px);
+  margin: 0 auto;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 600px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .summary-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Slide 27: page and nav */
+body {
+  background: #f4f7fb;
+  color: #243247;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.site-header,
+.main-nav {
+  padding: 1rem 5vw;
+  background: #16345a;
+  color: white;
+}
+
+.brand {
+  color: white;
+  font-weight: 700;
+}
+
+.main-nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: white;
+}
+
+/* Slide 27: cards, forms, tables */
+.metric {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.summary-card,
+form,
+.table-wrap {
+  background: white;
+  padding: 1rem;
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: .5rem;
+  text-align: left;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: .75rem;
+  margin: .35rem 0 1rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #f4a261;
+}

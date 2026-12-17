@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operations Request Tracker</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="brand" href="#dashboard">
+            Operations Request Tracker
+        </a>
+        <p class="demo-label">Demo prototype</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#new-request">New request</a>
+        <a href="#requests">Requests</a>
+        <a href="#users">Users</a>
+    </nav>
+    
+    <main id="main" class="page-shell">
+
+        <section id="dashboard" aria-labelledby="dashboard-title">
+
+            <h1 id="dashboard-title">Dashboard</h1>
+
+            <p class="intro">A quick view of team requests.</p>
+
+            <div class="summary-grid">
+
+                <article class="summary-card">
+                    <h2>Open</h2>
+                    <p class="metric">8</p>
+                </article>
+
+                <article class="summary-card">
+                    <h2>In progress</h2>
+                    <p class="metric">4</p>
+                </article>
+
+                <article class="summary-card">
+                    <h2>Completed</h2>
+                    <p class="metric">12</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="sign-in" aria-labelledby="signin-title">
+        
+            <h2 id="signin-title">Demo sign-in</h2>
+        
+            <form id="signin-form">
+        
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="username" required>
+        
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" required>
+        
+                <button type="submit">Continue to demo</button>
+        
+            </form>
+        
+            <p class="note">Demo only: do not enter a real password.</p>
+        
+        </section>
+
+        <section id="new-request" aria-labelledby="request-title">
+        
+            <h2 id="request-title">Create a request</h2>
+        
+            <form id="request-form">
+        
+                <label for="request-name">Request title</label>
+                <input id="request-name" name="title" type="text" required>
+        
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                    <option value="">Choose a category</option>
+                    <option>IT support</option>
+                    <option>Facilities</option>
+                    <option>Admin</option>
+                </select>
+        
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority" required>
+                    <option value="">Choose a priority</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+        
+                <label for="description">Description</label>
+                <textarea id="description" name="description" rows="4" required></textarea>
+        
+                <button type="submit">Submit request</button>
+        
+                <p id="form-message" role="status"></p>
+        
+            </form>
+        
+        </section>
+
+        <section id="requests" aria-labelledby="requests-title">
+        
+            <h2 id="requests-title">Requests</h2>
+        
+            <div class="table-wrap">
+        
+                <table>
+        
+                    <caption>Sample requests</caption>
+        
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Title</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Priority</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+        
+                    <tbody id="request-rows">
+        
+                        <tr>
+                            <td>REQ-101</td>
+                            <td>Replace charger</td>
+                            <td>IT support</td>
+                            <td>Medium</td>
+                            <td>Open</td>
+                        </tr>
+        
+                    </tbody>
+        
+                </table>
+        
+            </div>
+        
+        </section>
+
+
+        <section id="users" aria-labelledby="users-title">
+        
+            <h2 id="users-title">Users</h2>
+        
+            <div class="table-wrap">
+        
+                <table>
+        
+                    <caption>Sample project users</caption>
+        
+                    <thead>
+                        <tr>
+                            <th scope="col">Name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Role</th>
+                        </tr>
+                    </thead>
+        
+                    <tbody>
+        
+                        <tr>
+                            <td>Asha Rao</td>
+                            <td>asha@example.com</td>
+                            <td>Employee</td>
+                        </tr>
+        
+                        <tr>
+                            <td>Ravi Shah</td>
+                            <td>ravi@example.com</td>
+                            <td>Manager</td>
+                        </tr>
+        
+                        <tr>
+                            <td>Kuldeep Patil</td>
+                            <td>kuldeep@example.com</td>
+                            <td>Employee</td>
+                        </tr>
+        
+                    </tbody>
+        
+                </table>
+        
+            </div>
+        
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Team project prototype · sample data only</p>
+    </footer>
+</body>
+</html>
