@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "title": "Replace charger",
+    "category": "IT support",
+    "priority": "Medium",
+    "status": "Open",
+    "requester": "Asha Rao"
+  },
+  {
+    "id": 102,
+    "title": "Fix meeting-room light",
+    "category": "Facilities",
+    "priority": "High",
+    "status": "In progress",
+    "requester": "Ravi Shah"
+  },
+  {
+    "id": 103,
+    "title": "Update visitor policy",
+    "category": "Admin",
+    "priority": "Low",
+    "status": "Completed",
+    "requester": "Kuldeep Patil"
+  }
+]
