@@ -22,4 +22,13 @@ operations requests.
 | Kuldeep Patil | Git / QA Coordinator |
 
 ## Current class
-Class 2 - Git and GitHub collaboration
+Class 6 - Backend track and application architecture
+
+
+
+## Backend setup
+- Track: Java + Spring Boot
+- Prerequisites: JDK 21
+- Start command (PowerShell): `cd backend` then `.\mvnw.cmd spring-boot:run`
+- Health URL: http://localhost:8080/api/health
+- Expected response: status UP
