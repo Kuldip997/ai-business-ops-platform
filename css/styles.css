@@ -1,19 +1,46 @@
-/* css/styles.css */
+/* 1. Tokens (slide 9) */
+:root {
+  --color-primary: #16345a;
+  --color-accent: #149191;
+  --color-bg: #f4f7fb;
+  --color-surface: #ffffff;
+  --color-text: #243247;
+  --color-muted: #52627a;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --radius-card: 12px;
+}
 
-/* Slide 26: base and layout */
-* {
+/* 2. Base and typography (slides 6, 8, 10) */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: system-ui, Arial, sans-serif;
   line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
 }
 
+h1 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  margin: 0 0 var(--space-3);
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+/* 3. Layout (slides 16, 18) */
 .page-shell {
   width: min(100% - 2rem, 1100px);
-  margin: 0 auto;
+  margin-inline: auto;
+  padding-block: var(--space-3);
 }
 
 .summary-grid {
@@ -34,12 +61,8 @@ body {
   }
 }
 
-/* Slide 27: page and nav */
-body {
-  background: #f4f7fb;
-  color: #243247;
-}
 
+/* 4. Components: header and nav (slides 11, 19) */
 .skip-link {
   position: absolute;
   left: -999px;
@@ -52,9 +75,9 @@ body {
 
 .site-header,
 .main-nav {
-  padding: 1rem 5vw;
-  background: #16345a;
+  background: var(--color-primary);
   color: white;
+  padding: 1rem 5vw;
 }
 
 .brand {
@@ -64,57 +87,118 @@ body {
 
 .main-nav {
   display: flex;
-  gap: 1rem;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .main-nav a {
   color: white;
+  padding: .4rem .2rem;
+  text-decoration: none;
 }
 
-/* Slide 27: cards, forms, tables */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f2b84b;
+  outline-offset: 3px;
+}
+
+/* Components: dashboard cards (slides 13, 18) */
+.summary-card {
+  min-width: 0;
+  background: var(--color-surface);
+  border: 1px solid #d8e1ec;
+  border-radius: var(--radius-card);
+  padding: var(--space-2);
+}
+
+.summary-card h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-muted);
+}
+
 .metric {
+  margin: .25rem 0 0;
   font-size: 2rem;
   font-weight: 700;
 }
 
-.summary-card,
-form,
-.table-wrap {
-  background: white;
-  padding: 1rem;
+/* Components: forms and buttons (slides 11, 20) */
+form {
+  background: var(--color-surface);
+  padding: var(--space-2);
   border: 1px solid #d8e1ec;
-  border-radius: 12px;
+  border-radius: var(--radius-card);
 }
 
+.request-form {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: .25rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: .75rem;
+  border: 1px solid #9aa9ba;
+  border-radius: 8px;
+  font: inherit;
+}
+
+#signin-form input {
+  margin-bottom: var(--space-2);
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: .8rem 1rem;
+  background: var(--color-accent);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(.92);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #f2b84b;
+}
+
+/* Components: tables (slide 21) */
 .table-wrap {
   overflow-x: auto;
+  background: var(--color-surface);
+  border: 1px solid #d8e1ec;
+  border-radius: var(--radius-card);
 }
 
 table {
   width: 100%;
   border-collapse: collapse;
+  min-width: 520px;
 }
 
 th,
 td {
-  padding: .5rem;
   text-align: left;
-}
-
-input,
-select,
-textarea,
-button {
-  width: 100%;
-  padding: .75rem;
-  margin: .35rem 0 1rem;
-}
-
-button {
-  cursor: pointer;
-}
-
-:focus-visible {
-  outline: 3px solid #f4a261;
+  padding: .8rem 1rem;
+  border-bottom: 1px solid #e4eaf1;
 }
