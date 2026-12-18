@@ -32,3 +32,22 @@ Class 6 - Backend track and application architecture
 - Start command (PowerShell): `cd backend` then `.\mvnw.cmd spring-boot:run`
 - Health URL: http://localhost:8080/api/health
 - Expected response: status UP
+
+
+
+
+
+## Class 7: service layer
+Services: UserService, RequestService
+Validation: required fields, allowed priorities
+Tests: list, find, create, blank title, invalid priority (all passed)
+Remaining: HTTP routes (Class 8)
+
+| Test | Expected | Actual |
+|---|---|---|
+| List users | Returns sample users | 2 users returned |
+| Find user ID 1 | Returns Asha Rao | Asha Rao |
+| Find unknown user | User not found error | User not found |
+| Create valid request | New request, status Open | 102, Open |
+| Blank title | Title is required | Title is required |
+| Invalid priority | Low / Medium / High message | Priority must be Low, Medium or High |
