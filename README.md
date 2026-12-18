@@ -51,3 +51,16 @@ Remaining: HTTP routes (Class 8)
 | Create valid request | New request, status Open | 102, Open |
 | Blank title | Title is required | Title is required |
 | Invalid priority | Low / Medium / High message | Priority must be Low, Medium or High |
+
+
+## Class 8: CRUD API v1
+| Method | Path | Success | Failure |
+|---|---|---|---|
+| GET | /api/requests | 200 | |
+| GET | /api/requests/{id} | 200 | 404 |
+| POST | /api/requests | 201 | 400 |
+| PUT | /api/requests/{id} | 200 | 404 / 400 |
+| DELETE | /api/requests/{id} | 200 | 404 |
+
+Tests: see docs/api-test-results.md
+Known limitations: data is in memory and resets on restart; the frontend is not connected to the API yet.
